@@ -20,7 +20,6 @@ Organizacion-de-los-Sistemas-de-Computo/
 └── Proyectos/
     ├── Division-entera-Complemento-9-ODSC/
     ├── Secuencia-de-Collatz-ODSC/
-    ├── Sistemas-Operativos-ODSC/
     └── SSEM-48-ODSC/
 ```
 
