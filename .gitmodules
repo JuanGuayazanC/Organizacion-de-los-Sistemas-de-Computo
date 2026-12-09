@@ -10,6 +10,10 @@
 	path = Proyectos/Secuencia-de-Collatz-ODSC
 	url = https://github.com/JuanGuayazanC/Secuencia-de-Collatz-ODSC.git
 	branch = main
+[submodule "Proyectos/Sistemas-Operativos-ODSC"]
+	path = Proyectos/Sistemas-Operativos-ODSC
+	url = https://github.com/JuanGuayazanC/Sistemas-Operativos-ODSC.git
+	branch = main
 [submodule "Proyectos/SSEM-48-ODSC"]
 	path = Proyectos/SSEM-48-ODSC
 	url = https://github.com/JuanGuayazanC/SSEM-48-ODSC.git
